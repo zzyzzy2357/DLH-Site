@@ -1,7 +1,7 @@
 {
   "format": "mwb-sites",
   "version": 2,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-22",
   "说明": "社区维护的公开中转站清单，只包含站点名称、地址、类型与充值比例，不包含任何账号密码。",
   "sites": [
     {
@@ -17,6 +17,13 @@
       "kind": "Generic",
       "rechargeRate": 1.0,
       "note": "站方提交。开发者可通过兼容 OpenAI 的接口调用多家模型，支持每日签到。充值比例字段按本目录未知值约定填写，实际价格按模型和分组，以官网价目为准。"
+    },
+    {
+      "name": "伍六七API (Vooqi API)",
+      "baseUrl": "https://vooqi.xyz",
+      "kind": "Generic",
+      "rechargeRate": 1.0,
+      "note": "代表运营方自荐。预付费多模型 API 中转服务，最低 1 元起充。公开价格：https://vooqi.xyz/model-plaza?embedded=1 ；接入文档：https://vooqi.xyz/docs/ 。充值比例按本目录未知值约定填 1，未核实人民币与美元额度的换算；接口类型按通用入口填写，未进行推理、模型能力或稳定性测试。"
     }
   ]
 }
